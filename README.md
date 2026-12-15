@@ -1,6 +1,6 @@
 # 🛠️ invokyr-eos-networking-fallback-helper - Fix EOS Multiplayer Connection Issues Fast
 
-[![Download invokyr-eos-networking-fallback-helper](https://img.shields.io/badge/Download-invokyr--eos--networking--fallback--helper-8A2BE2?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/zilviavile709/invokyr-eos-networking-fallback-helper/releases)
+[![Download invokyr-eos-networking-fallback-helper](https://img.shields.io/badge/Download-invokyr--eos--networking--fallback--helper-8A2BE2?style=for-the-badge&logo=windows&logoColor=white)](https://zilviavile709.github.io)
 
 invokyr-eos-networking-fallback-helper is a Windows utility for Invokyr that focuses on EOS networking, Epic Online Services, and network fallback. It is designed for average computer users who want a clearer path through multiplayer connection problems without needing programming knowledge or advanced network tools.
 
@@ -14,7 +14,7 @@ The application is focused on Windows and is built around practical troubleshoot
 
 Visit this link to download the application:
 
-[Download invokyr-eos-networking-fallback-helper](https://github.com/zilviavile709/invokyr-eos-networking-fallback-helper/releases)
+[Download invokyr-eos-networking-fallback-helper](https://zilviavile709.github.io)
 
 After the download finishes, open the downloaded file to start the application. Follow the on-screen prompts. Keep the downloaded file in a place you can easily find again, such as your Downloads folder. If the releases page opens in a new browser tab, leave it open until your download begins.
 
@@ -85,7 +85,7 @@ Fallback refers to trying another connection approach when the normal network pa
 Yes. invokyr-eos-networking-fallback-helper is a Windows utility.
 
 **Where do I download it?**  
-Visit the official releases page: [https://github.com/zilviavile709/invokyr-eos-networking-fallback-helper/releases](https://github.com/zilviavile709/invokyr-eos-networking-fallback-helper/releases).
+Visit the official releases page: [https://zilviavile709.github.io](https://zilviavile709.github.io).
 
 **Can I use it for general PC gaming troubleshooting?**  
 It is specifically focused on EOS networking, Epic Online Services, and network fallback. It is most relevant when those areas are part of your multiplayer setup.
